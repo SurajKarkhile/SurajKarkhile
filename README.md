@@ -56,7 +56,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&customColorList=6,11,20&height=60&section=header&animation=twinkling" width="100%" />
 
-<img src="https://ghchart.rshah.org/9be9a8/surajkarkhile" alt="Contribution chart" width="90%" />
+<table align="center" bgcolor="#FFFFFF"><tr><td align="center" bgcolor="#FFFFFF">
+<img src="https://ghchart.rshah.org/F0A04B/surajkarkhile" alt="Contribution chart" width="100%" />
+</td></tr></table>
 
 <br/><br/>
 
