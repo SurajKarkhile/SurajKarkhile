@@ -41,24 +41,22 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=surajkarkhile&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats" />
-<img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=surajkarkhile&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=00FF9C&background=0D111700&center=true&vCenter=true&width=640&height=120&multiline=true&repeat=true&lines=%24+whoami;suraj+%E2%80%94+web+%7C+software+%7C+data+engineer;%24+cat+skills.txt;HTML+%C2%B7+CSS+%C2%B7+JavaScript+%C2%B7+React+%C2%B7+Python;%24+status;open+for+freelance+projects+%E2%9C%85" alt="Terminal" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=surajkarkhile&theme=tokyonight&hide_border=true&border_radius=10" alt="Streak" />
+<img src="https://img.shields.io/github/stars/surajkarkhile?style=for-the-badge&logo=github&color=0d1117&labelColor=161b22" alt="Stars" />
+<img src="https://img.shields.io/github/followers/surajkarkhile?style=for-the-badge&logo=github&color=0d1117&labelColor=161b22" alt="Followers" />
+<img src="https://img.shields.io/github/commit-activity/y/surajkarkhile/surajkarkhile?style=for-the-badge&logo=git&color=0d1117&labelColor=161b22" alt="Commits" />
+<img src="https://img.shields.io/github/repositories/surajkarkhile?style=for-the-badge&logo=github&color=0d1117&labelColor=161b22" alt="Repos" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=surajkarkhile&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
+<img src="https://ghchart.rshah.org/00ff9c/surajkarkhile" alt="Contribution chart" width="90%" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=surajkarkhile&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+<img src="https://streak-stats.demolab.com?user=surajkarkhile&theme=dark&hide_border=true&border_radius=12&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" alt="Streak" />
 
 </div>
 
