@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Suraj%20Karkhile&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=800&height=50&lines=Building+websites+for+local+businesses;Turning+ideas+into+fast+web+apps;Helping+students+ship+college+projects;Open+to+freelance+work" alt="Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C9D1D9&center=true&vCenter=true&width=800&height=50&lines=Building+websites+for+local+businesses;Turning+ideas+into+fast+web+apps;Helping+students+ship+college+projects;Open+to+freelance+work" alt="Typing" />
 
 <br/>
 
@@ -24,7 +24,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&height=60&repeat=true&lines=Hi%2C+I'm+Suraj+from+Pune%2C+India;I+build+websites+and+web+apps;Always+learning+something+new;Let's+build+something+together" alt="Terminal" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=640&height=60&repeat=true&lines=Hi%2C+I'm+Suraj+from+Pune%2C+India;I+build+websites+and+web+apps;Always+learning+something+new;Let's+build+something+together" alt="Terminal" />
 
 </div>
 
@@ -52,11 +52,11 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=surajkarkhile&bg_color=0d1117&color=36BCF7&line=36BCF7&point=FFFFFF&area=true&area_color=36BCF7&hide_border=true&radius=10" alt="Contribution chart" width="90%" />
+<img src="https://ghchart.rshah.org/9be9a8/surajkarkhile" alt="Contribution chart" width="90%" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=surajkarkhile&theme=transparent&hide_border=true&background=00000000&ring=36BCF7&fire=36BCF7&currStreakNum=36BCF7&currStreakLabel=36BCF7&sideNums=36BCF7&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="Streak" />
+<img src="https://streak-stats.demolab.com?user=surajkarkhile&theme=default&hide_border=true&border_radius=12&background=161B22&ring=F0A04B&fire=F0A04B&currStreakNum=FFFFFF&currStreakLabel=F0A04B&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&card_width=500&card_height=195" alt="Streak" />
 
 </div>
 
