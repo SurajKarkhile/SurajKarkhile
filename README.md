@@ -72,15 +72,9 @@
 
 <div align="center">
 
-<a href="https://github.com/surajkarkhile/your-repo">
-  <img src="https://img.shields.io/badge/TK%20Photography-Portfolio%20%26%20Store-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://github.com/surajkarkhile/your-repo-two">
-  <img src="https://img.shields.io/badge/Project%20Two-Short%20description-2c5364?style=for-the-badge&logo=github" />
-</a>
-<a href="https://github.com/surajkarkhile/your-repo-three">
-  <img src="https://img.shields.io/badge/Project%20Three-Short%20description-203a43?style=for-the-badge&logo=github" />
-</a>
+<img src="https://img.shields.io/badge/TK%20Photography-Portfolio%20%26%20Store-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/Project%20Two-Short%20description-2c5364?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/Project%20Three-Short%20description-203a43?style=for-the-badge&logo=github" />
 
 </div>
 
