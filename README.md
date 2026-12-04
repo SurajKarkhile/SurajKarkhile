@@ -41,12 +41,24 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=surajkarkhile&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=surajkarkhile&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=surajkarkhile&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats" />
+<img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=surajkarkhile&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=surajkarkhile&theme=tokyonight&hide_border=true" alt="Streak" />
+<img src="https://streak-stats.demolab.com?user=surajkarkhile&theme=tokyonight&hide_border=true&border_radius=10" alt="Streak" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=surajkarkhile&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=surajkarkhile&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 
 </div>
 
@@ -54,11 +66,20 @@
 
 ## 🚀 Featured Projects
 
-| Project | Description | Tech |
-|---|---|---|
-| [TK Photography](https://github.com/surajkarkhile/your-repo) | Portfolio and online store for a photographer | HTML, CSS, JS |
-| [Project Two](https://github.com/surajkarkhile/your-repo) | Short one-line description | Tech used |
-| [Project Three](https://github.com/surajkarkhile/your-repo) | Short one-line description | Tech used |
+<div align="center">
+
+<a href="https://github.com/surajkarkhile/your-repo">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=surajkarkhile&repo=your-repo&theme=tokyonight&hide_border=true&border_radius=10" />
+</a>
+<a href="https://github.com/surajkarkhile/your-repo-two">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=surajkarkhile&repo=your-repo-two&theme=tokyonight&hide_border=true&border_radius=10" />
+</a>
+
+<a href="https://github.com/surajkarkhile/your-repo-three">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=surajkarkhile&repo=your-repo-three&theme=tokyonight&hide_border=true&border_radius=10" />
+</a>
+
+</div>
 
 ---
 
