@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=SURAJ%20KARKHILE&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Web%20Developer%20%7C%20Software%20Developer%20%7C%20Data%20Engineer&descAlignY=60&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Suraj%20Karkhile&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=800&height=50&lines=Building+websites+for+local+businesses;Turning+ideas+into+fast+web+apps;Helping+students+ship+college+projects;Open+to+freelance+work" alt="Typing" />
 
@@ -24,14 +24,17 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=800&color=00FF9C&center=true&vCenter=true&width=640&height=110&multiline=true&repeat=true&lines=%24+whoami;suraj+%E2%80%94+web+%7C+software+%7C+data+engineer;%24+location;Pune%2C+Maharashtra%2C+India;%24+status;open+for+freelance+projects" alt="Terminal" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&height=60&repeat=true&lines=Hi%2C+I'm+Suraj+from+Pune%2C+India;I+build+websites+and+web+apps;Always+learning+something+new;Let's+build+something+together" alt="Terminal" />
 
 </div>
 
-- Freelance web developer, software developer and data engineer
-- Building websites for local businesses and college projects
-- Recently built a portfolio and store website for a photographer
-- Always learning something new
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3500&pause=1200&color=FFFFFF&center=true&vCenter=true&width=800&height=50&lines=Freelance+Web+Developer;Software+Developer;Data+Engineer" alt="Roles" />
+
+<p>Building websites for local businesses and college projects.<br/>Recently built a portfolio and store website for a photographer.</p>
+
+</div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
@@ -49,11 +52,11 @@
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/00ff9c/surajkarkhile" alt="Contribution chart" width="90%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=surajkarkhile&bg_color=0d1117&color=36BCF7&line=36BCF7&point=FFFFFF&area=true&area_color=36BCF7&hide_border=true&radius=10" alt="Contribution chart" width="90%" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=surajkarkhile&theme=dark&hide_border=true&border_radius=12&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" alt="Streak" />
+<img src="https://streak-stats.demolab.com?user=surajkarkhile&theme=transparent&hide_border=true&background=00000000&ring=36BCF7&fire=36BCF7&currStreakNum=36BCF7&currStreakLabel=36BCF7&sideNums=36BCF7&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="Streak" />
 
 </div>
 
@@ -86,7 +89,6 @@ Need a website for your shop, business or college project? I'd love to help.
 <br/><br/>
 
 <a href="mailto:karkhilesuraj4787@gmail.com"><img src="https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://wa.me/91XXXXXXXXXX"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 <a href="https://linkedin.com/in/surajkarkhile"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 <br/><br/>
