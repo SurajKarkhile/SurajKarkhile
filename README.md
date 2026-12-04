@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Suraj%20Karkhile&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C9D1D9&center=true&vCenter=true&width=800&height=50&lines=Building+websites+for+local+businesses;Turning+ideas+into+fast+web+apps;Helping+students+ship+college+projects;Open+to+freelance+work" alt="Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0F766E&center=true&vCenter=true&width=800&height=50&lines=Building+websites+for+local+businesses;Turning+ideas+into+fast+web+apps;Helping+students+ship+college+projects;Open+to+freelance+work" alt="Typing" />
 
 <br/>
 
@@ -24,13 +24,13 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=640&height=60&repeat=true&lines=Hi%2C+I'm+Suraj+from+Pune%2C+India;I+build+websites+and+web+apps;Always+learning+something+new;Let's+build+something+together" alt="Terminal" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=0F766E&center=true&vCenter=true&width=640&height=60&repeat=true&lines=Hi%2C+I'm+Suraj+from+Pune%2C+India;I+build+websites+and+web+apps;Always+learning+something+new;Let's+build+something+together" alt="Terminal" />
 
 </div>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3500&pause=1200&color=FFFFFF&center=true&vCenter=true&width=800&height=50&lines=Freelance+Web+Developer;Software+Developer;Data+Engineer" alt="Roles" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3500&pause=1200&color=D9480F&center=true&vCenter=true&width=800&height=50&lines=Freelance+Web+Developer;Software+Developer;Data+Engineer" alt="Roles" />
 
 <p>Building websites for local businesses and college projects.<br/>Recently built a portfolio and store website for a photographer.</p>
 
@@ -52,11 +52,15 @@
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=18&duration=3000&pause=800&color=D9480F&center=true&vCenter=true&width=600&height=40&lines=Commit+by+commit%2C+one+project+at+a+time;Consistency+beats+intensity;Code.+Ship.+Repeat." alt="Activity tagline" />
+
+<img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&customColorList=6,11,20&height=60&section=header&animation=twinkling" width="100%" />
+
 <img src="https://ghchart.rshah.org/9be9a8/surajkarkhile" alt="Contribution chart" width="90%" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=surajkarkhile&theme=default&hide_border=true&border_radius=12&background=161B22&ring=F0A04B&fire=F0A04B&currStreakNum=FFFFFF&currStreakLabel=F0A04B&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&card_width=500&card_height=195" alt="Streak" />
+<img src="https://streak-stats.demolab.com?user=surajkarkhile&theme=default&hide_border=false&border_radius=12&background=FFFFFF&ring=F0A04B&fire=F0A04B&currStreakNum=24292F&currStreakLabel=F0A04B&sideNums=24292F&sideLabels=57606A&dates=6E7781&stroke=D0D7DE&card_width=500&card_height=195" alt="Streak" />
 
 </div>
 
