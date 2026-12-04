@@ -1,7 +1,7 @@
 <!-- ANIMATED HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi%2C%20I'm%20Suraj%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Freelance%20Web%20Developer&descAlignY=58&descSize=22" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi%2C%20I'm%20Suraj%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Software%20Developer%20%7C%20Data%20Engineer&descAlignY=58&descSize=22" width="100%" />
 
 <!-- TYPING ANIMATION -->
 <a href="https://git.io/typing-svg">
@@ -19,11 +19,11 @@
 
 ## 👨‍💻 About Me
 
-- 🌍 Based in Ahilyanagar, Maharashtra, India
-- 💼 Freelance web developer building websites for local businesses and college projects
+- 🌍 Based in Pune, Maharashtra, India
+- 💼 Freelance web developer, software developer and data engineer, building websites for local businesses and college projects
 - 📸 Recently built a portfolio and store website for a photographer
 - 🌱 Always learning something new in web development
-- 📫 Reach me: your-email@example.com
+- 📫 Reach me: karkhilesuraj4787@gmail.com
 
 ---
 
@@ -68,7 +68,7 @@ Need a website for your shop, business or college project? I'd love to help.
 
 <div align="center">
 
-<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:karkhilesuraj4787@gmail.com"><img src="https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://wa.me/91XXXXXXXXXX"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 <a href="https://linkedin.com/in/surajkarkhile"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
