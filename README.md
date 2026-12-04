@@ -56,13 +56,17 @@
 
 <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&customColorList=6,11,20&height=60&section=header&animation=twinkling" width="100%" />
 
-<table align="center" bgcolor="#FFFFFF"><tr><td align="center" bgcolor="#FFFFFF">
-<img src="https://ghchart.rshah.org/F0A04B/surajkarkhile" alt="Contribution chart" width="100%" />
-</td></tr></table>
+<br/>
+
+<img src="https://img.shields.io/badge/Focus-Web%20Development-0F766E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Focus-Software%20Development-D9480F?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Focus-Data%20Engineering-57606A?style=for-the-badge" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=surajkarkhile&theme=default&hide_border=false&border_radius=12&background=FFFFFF&ring=F0A04B&fire=F0A04B&currStreakNum=24292F&currStreakLabel=F0A04B&sideNums=24292F&sideLabels=57606A&dates=6E7781&stroke=D0D7DE&card_width=500&card_height=195" alt="Streak" />
+<img src="https://img.shields.io/github/followers/surajkarkhile?style=for-the-badge&logo=github&label=Followers&color=0F766E" />
+<img src="https://img.shields.io/github/stars/surajkarkhile?style=for-the-badge&logo=github&label=Stars&color=D9480F" />
+<img src="https://img.shields.io/github/repositories/surajkarkhile?style=for-the-badge&logo=github&label=Repositories&color=57606A" />
 
 </div>
 
